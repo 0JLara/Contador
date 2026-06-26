@@ -19,14 +19,18 @@ const [isActivo, setIsActivo] = useState(false);
     if (count>=1){
         setCount((count) => count - 1)
     }
+    if(count===10){
+        setIsActivo(!isActivo);
+        setMostrarDiv(!mostrarDiv);
+    }
 
   };
 
   return (
     
-    <div style={{ display: "flex", justifyContent: "center", alignItems: "center", height: "100vh" }}>
+    <div style={{ flexDirection: 'column',display: "flex", justifyContent: "center", alignItems: "center", height: "100vh" }}>
     <div>
-    <label >El valor acutual es ${count}</label>
+    <label >El valor acutual es {count}</label>
     </div>
     <br />
 
@@ -38,10 +42,11 @@ const [isActivo, setIsActivo] = useState(false);
     <button onClick={Decremento}>
       -
     </button>
-    {mostrarDiv && <div style={{ padding: '20px' }}>
+  
+    </div>
+      {mostrarDiv && <div style={{ padding: '20px' }}>
           Haz llegado al limite!
         </div>}
-    </div>
     </div>
 
   );
