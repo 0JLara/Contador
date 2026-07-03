@@ -2,7 +2,7 @@
 
 Aplicación desarrollada con React y TypeScript que implementa un contador interactivo con control de límites, manejo de estado y renderizado condicional.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 - Incremento y decremento de contador
 - Límites mínimo y máximo (0 - 10)
@@ -11,7 +11,7 @@ Aplicación desarrollada con React y TypeScript que implementa un contador inter
 - Uso de estados derivados para evitar redundancia en el estado
 - Actualizaciones funcionales con `useState`
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 - React
 - TypeScript
@@ -19,21 +19,14 @@ Aplicación desarrollada con React y TypeScript que implementa un contador inter
 - Vite
 - CSS inline / básico
 
-## 🎯 Objetivo del proyecto
+##  Objetivo del proyecto
 
 Practicar fundamentos de React como manejo de estado, renderizado condicional y buenas prácticas evitando duplicación de estado innecesario.
 
-## 🌐 Demo
+##  Demo
 
 https://contador-9q2ex8yoo-ingjorgeglara.vercel.app/
 
-## 📦 Repositorio
+##  Repositorio
 
 https://github.com/0JLara/Contador
-
-## 🔮 Mejoras futuras
-
-- Botón de reinicio
-- Animaciones en cambios de valor
-- Persistencia con localStorage
-- Historial de valores del contador
