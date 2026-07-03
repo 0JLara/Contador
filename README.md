@@ -1,77 +1,39 @@
-# React + TypeScript + Vite
+# React Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación desarrollada con React y TypeScript que implementa un contador interactivo con control de límites, manejo de estado y renderizado condicional.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Incremento y decremento de contador
+- Límites mínimo y máximo (0 - 10)
+- Deshabilitación dinámica de botones según estado
+- Mensajes de alerta en los límites
+- Uso de estados derivados para evitar redundancia en el estado
+- Actualizaciones funcionales con `useState`
 
-## React Compiler
+## 🛠️ Tecnologías
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React
+- TypeScript
+- Hooks (useState)
+- Vite
+- CSS inline / básico
 
-Note: This will impact Vite dev & build performances.
+## 🎯 Objetivo del proyecto
 
-## Expanding the ESLint configuration
+Practicar fundamentos de React como manejo de estado, renderizado condicional y buenas prácticas evitando duplicación de estado innecesario.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🌐 Demo
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+https://contador-9q2ex8yoo-ingjorgeglara.vercel.app/
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📦 Repositorio
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+https://github.com/0JLara/Contador
 
-```
+## 🔮 Mejoras futuras
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+- Botón de reinicio
+- Animaciones en cambios de valor
+- Persistencia con localStorage
+- Historial de valores del contador
