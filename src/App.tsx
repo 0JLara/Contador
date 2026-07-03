@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Contador } from './functions'
+//import { Contador } from './functions'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
